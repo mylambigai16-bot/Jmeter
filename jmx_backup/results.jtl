@@ -1,0 +1,9 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1784256937870,1486,/-5,200,OK,Scripting_ThreadGroup 1-1,text,true,,2393,662,1,1,https://blazedemo.com/,1484,0,847
+1784256937770,1486,TC_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Scripting_ThreadGroup 1-1,,true,,2393,662,1,1,null,1484,2026,847
+1784256941284,630,/reserve.php-13,200,OK,Scripting_ThreadGroup 1-1,text,true,,2383,870,1,1,https://blazedemo.com/reserve.php,628,0,0
+1784256941283,630,TC_FindFlight,200,"Number of samples in transaction : 1, number of failing samples : 0",Scripting_ThreadGroup 1-1,,true,,2383,870,1,1,null,628,356,0
+1784256942271,453,/purchase.php-14,200,OK,Scripting_ThreadGroup 1-1,text,true,,2530,951,1,1,https://blazedemo.com/purchase.php,452,0,0
+1784256942270,453,TC_ChooseFlight,200,"Number of samples in transaction : 1, number of failing samples : 0",Scripting_ThreadGroup 1-1,,true,,2530,951,1,1,null,452,4,0
+1784256942728,712,/confirmation.php-17,200,OK,Scripting_ThreadGroup 1-1,text,true,,2293,1009,1,1,https://blazedemo.com/confirmation.php,711,0,0
+1784256942727,712,Transaction Controller,200,"Number of samples in transaction : 1, number of failing samples : 0",Scripting_ThreadGroup 1-1,,true,,2293,1009,1,1,null,711,3,0
